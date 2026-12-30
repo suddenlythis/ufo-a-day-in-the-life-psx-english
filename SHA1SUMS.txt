@@ -1,0 +1,13 @@
+UFO - A Day in the Life (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+25e8b2546040871b89dd85ad626291e630d7712a  UFOADayInTheLife-EN-v1.0.zip
+
+Files inside the zip
+95082bd72914653db9a43505bae945377e31aa75  UFOADayInTheLife-EN-v1.0.xdelta
+
+Your original files
+66ad72414e94c56f0626165d5b6db2252d76741a  UFO - A Day in the Life (Japan).bin
+
+After patching
+1ad54bda5ba4f87b02130c4a9f28b2664248ccd1  UFO - A Day in the Life (English).bin
